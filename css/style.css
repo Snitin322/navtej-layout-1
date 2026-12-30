@@ -265,3 +265,6 @@ dialog button { position: fixed; right: 16px; top: 16px; min-width: 48px; min-he
   @keyframes light { from { opacity: .15; } }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Home page preview: links are switched off */
+a:not([href]) { cursor: default; }
